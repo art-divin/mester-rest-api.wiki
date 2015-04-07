@@ -1,5 +1,17 @@
 # JSON Structure
 
+- [Project Entity](##)
+	- [**GET** `/projects`](#)
+	- [**GET** `/project/$id`](#)
+	- [**DELETE** `project/$id`](#)
+	- [**POST** `/project`](#)
+- [Test Case Entity](#)
+	- [**GET** `/project/$id/testcases`](#)
+	- [**GET** `/testcase/$id`](#)
+	- [**DELETE** /testcase/$id](#)
+	- [**POST** `/testcase`](#)
+
+
 ## Project Entity
 ### **GET** `/projects`
 
