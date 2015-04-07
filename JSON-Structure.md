@@ -1,15 +1,15 @@
 # JSON Structure
 
-- [Project Entity](##)
-	- [**GET** `/projects`](#)
-	- [**GET** `/project/$id`](#)
-	- [**DELETE** `project/$id`](#)
-	- [**POST** `/project`](#)
-- [Test Case Entity](#)
-	- [**GET** `/project/$id/testcases`](#)
-	- [**GET** `/testcase/$id`](#)
-	- [**DELETE** /testcase/$id](#)
-	- [**POST** `/testcase`](#)
+- [Project Entity](#project-entity)
+	- [**GET** `/projects`](#get-projects)
+	- [**GET** `/project/$id`](#get-project-id)
+	- [**DELETE** `/project/$id`](#delete-project-id)
+	- [**POST** `/project`](#post-project)
+- [Test Case Entity](#test-case-entity)
+	- [**GET** `/project/$id/testcases`](#get-project-id-testcases)
+	- [**GET** `/testcase/$id`](#get-testcase-id)
+	- [**DELETE** /testcase/$id](#delete-testcase-id)
+	- [**POST** `/testcase`](#post-testcase)
 
 
 ## Project Entity
@@ -44,7 +44,7 @@ This request responds with a specific project body. Specify ID parameter in orde
       "status": "ok"
     }
 -
-### **DELETE** `project/$id`
+### **DELETE** `/project/$id`
 
 This request deletes specified project. Specify ID parameter in order to delete specific project.
 
