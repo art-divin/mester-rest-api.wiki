@@ -2,6 +2,9 @@
 
 ## Project Entity
 ### **GET** `/projects`
+
+This request responds with a list of all Project instances that are available.
+
 #### Response Example:
     {
       "result": 
@@ -16,6 +19,9 @@
     }
 -
 ### **GET** `/project/$id`
+
+This request responds with a specific project body. Specify ID parameter in order to fetch specific project.
+
 #### Response Example:
     {
       "result": {
@@ -27,12 +33,18 @@
     }
 -
 ### **DELETE** `project/$id`
+
+This request deletes specified project. Specify ID parameter in order to delete specific project.
+
 #### Response Example:
     {
       "status": "ok"
     }
 -
 ### **POST** `/project`
+
+This request creates a Project entity and responds with all available Project instances.
+
 #### Request Example:
     {
       name = "Project 2";
