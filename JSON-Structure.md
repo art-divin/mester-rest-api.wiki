@@ -67,3 +67,81 @@ This request creates a Project entity and responds with all available Project in
       ],
       "status": "ok"
     }
+
+## Test Case Entity
+### **GET** `/project/$id/testcases`
+
+This request responds with all available Test Case instances for specified project. Specify ID parameter in order to fetch specific project Test Cases.
+
+#### Response Example:
+    {
+      "result": 
+      [
+        {
+          "id": "4",
+          "title": "Test Case 2",
+          "creationDate": "2015-04-07 19:54:55 +0000",
+          "projectId": "2",
+          "steps": 
+          [
+            {
+              "id": "7",
+              "number": 1,
+              "text": "text for the first step",
+              "creationDate": "2015-04-07 19:54:55 +0000",
+              "testCaseId": "4"
+            }
+          ]
+      ],
+      "status": "ok"
+    }
+-
+### **GET** `/testcase/$id`
+
+This request responds with specific Test Case instance. Specify ID parameter in order to fetch specific Test Case.
+
+#### Response Example:
+    {
+      "result": {
+        "id": "4",
+        "title": "Test Case 2",
+        "creationDate": "2015-04-07 19:54:55 +0000",
+        "projectId": "2",
+        "steps": 
+        [
+          {
+            "id": "7",
+            "number": 1,
+            "text": "text for the first step",
+            "creationDate": "2015-04-07 19:54:55 +0000",
+            "testCaseId": "4"
+          }
+        ]
+      },
+      "status": "ok"
+    }
+-
+### **DELETE** /testcase/$id
+
+This request deletes specified Test Case. Specify ID parameter in order to remove specific Test Case.
+
+#### Response Example:
+    {
+      "status": "ok"
+    }
+-
+### **POST** `/testcase`
+
+This request creates a Test Case instance.
+
+#### Request Example:
+    {
+      projectId = 2;
+      title = "Test Case Door";
+    }
+
+#### Response Example:
+    {
+      "status": "ok"
+    }
+-
