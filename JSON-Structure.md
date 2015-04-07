@@ -8,7 +8,7 @@
 - [Test Case Entity](#test-case-entity)
 	- [**GET** `/project/$id/testcases`](#get-project-id-testcases)
 	- [**GET** `/testcase/$id`](#get-testcase-id)
-	- [**DELETE** /testcase/$id](#delete-testcase-id)
+	- [**DELETE** `/testcase/$id`](#delete-testcase-id)
 	- [**POST** `/testcase`](#post-testcase)
 
 
@@ -133,7 +133,7 @@ This request responds with specific Test Case instance. Specify ID parameter in 
       "status": "ok"
     }
 -
-### **DELETE** /testcase/$id
+### **DELETE** `/testcase/$id`
 
 This request deletes specified Test Case. Specify ID parameter in order to remove specific Test Case.
 
