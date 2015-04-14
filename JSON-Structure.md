@@ -6,7 +6,7 @@
 	- [**DELETE** `/project/$id`](#delete-projectid)
 	- [**POST** `/project`](#post-project)
 - [Test Case Entity](#test-case-entity)
-	- [**GET** `/project/$id/testcases`](#get-projectid-testcases)
+	- [**GET** `/project/$id/testcases`](#get-projectidtestcases)
 	- [**GET** `/testcase/$id`](#get-testcaseid)
 	- [**DELETE** `/testcase/$id`](#delete-testcaseid)
 	- [**POST** `/testcase`](#post-testcase)
