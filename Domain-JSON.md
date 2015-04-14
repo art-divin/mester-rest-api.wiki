@@ -14,6 +14,9 @@
 	- [**GET** `/testcase/$id/steps`](#get-testcaseidsteps)
 	- [**POST** `/step`](#post-step)
 	- [**DELETE** `/step/$id`](#delete-stepid)
+- [CaseTest Entity](#casetest-entity)
+	- [**GET** `/project/$id/tests`](#get-projectidtests)
+	- [**PUT** `/test/$id/start`](#put-testidstart)
 
 
 ## Project Entity
@@ -212,3 +215,96 @@ This method removes TestStep entity. Specify ID parameter in order to remove spe
     {
       "status": "ok"
     }
+
+## CaseTest Entity
+### **GET** `/project/$id/tests`
+
+This method returns all instances of CaseTest that are available. Specify ID parameter in order to fetch CaseTest instances for specific Project.
+
+#### Response Example:
+    {
+      "status": "ok",
+      "result": 
+      [
+        {
+          "id": "2",
+          "status": "default",
+          "creationDate": "2015-04-07 19:54:55 +0000",
+          "startDate": null,
+          "endDate": null,
+          "projectId": "2",
+          "caseTests": 
+          [
+            {
+              "id": "3",
+              "status": "default",
+              "creationDate": "2015-04-07 19:54:55 +0000",
+              "stepTests": 
+              [
+                {
+                  "id": "5",
+                  "status": "default",
+                  "creationDate": "2015-04-07 19:54:55 +0000",
+                  "testStepId": "6",
+                  "caseTestId": "3"
+                },
+                {
+                  "id": "6",
+                  "status": "default",
+                  "creationDate": "2015-04-07 19:54:55 +0000",
+                  "testStepId": "5",
+                  "caseTestId": "3"
+                }
+              ],
+              "testId": "2",
+              "testCaseId": "3"
+            }
+          ]
+        }
+      ]
+    }
+-
+### **PUT** `/test/$id/start`
+
+This request marks instance of CaseTest as started. Specify ID parameter in order to update specific CaseTest status.
+
+#### Response Example:
+    {
+      "status": "ok",
+      "result": {
+        "id": "2",
+        "status": "default",
+        "creationDate": "2015-04-07 19:54:55 +0000",
+        "startDate": "2015-04-14 20:50:14 +0000",
+        "endDate": null,
+        "projectId": "2",
+        "caseTests": 
+        [
+          {
+            "id": "3",
+            "status": "default",
+            "creationDate": "2015-04-07 19:54:55 +0000",
+            "stepTests": 
+            [
+              {
+                "id": "5",
+                "status": "default",
+                "creationDate": "2015-04-07 19:54:55 +0000",
+                "testStepId": "6",
+                "caseTestId": "3"
+              },
+              {
+                "id": "6",
+                "status": "default",
+                "creationDate": "2015-04-07 19:54:55 +0000",
+                "testStepId": "5",
+                "caseTestId": "3"
+              }
+            ],
+            "testId": "2",
+            "testCaseId": "3"
+          }
+        ]
+      }
+    }
+-
