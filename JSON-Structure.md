@@ -59,7 +59,7 @@ This request creates a Project entity and responds with all available Project in
 
 #### Request Example:
     {
-      name = "Project 2";
+      "name": "Project 2"
     }
 
 #### Response Example:
@@ -148,8 +148,51 @@ This request creates a Test Case instance.
 
 #### Request Example:
     {
-      projectId = 2;
-      title = "Test Case Door";
+      "projectId": 2,
+      "title": "Test Case Door"
+    }
+
+#### Response Example:
+    {
+      "status": "ok"
+    }
+
+## Step Entity
+### **GET** `/testcase/$id/steps`
+
+This method returns test steps for specified TestCase entity. Specify ID parameter in order to get specific Test Case' `Step`s.
+
+#### Response Example:
+    {
+      "result": 
+      [
+        {
+          "id": "5",
+          "number": 1,
+          "text": "text for the first step",
+          "creationDate": "2015-04-07 19:54:55 +0000",
+          "testCaseId": "3"
+        },
+        {
+          "id": "6",
+          "number": 2,
+          "text": "text for the second step",
+          "creationDate": "2015-04-07 19:54:55 +0000",
+          "testCaseId": "3"
+        }
+      ],
+      "status": "ok"
+    }
+-
+### **POST** `/step`
+
+This method creates a step as specified in the request payload.
+
+#### Request Example:
+    {
+        "number": 3,
+        "testCaseId": 4,
+        "text": "third step"
     }
 
 #### Response Example:
@@ -157,3 +200,11 @@ This request creates a Test Case instance.
       "status": "ok"
     }
 -
+### **DELETE** `/step/$id`
+
+This method removes TestStep entity. Specify ID parameter in order to remove specific TestStep instance.
+
+#### Response Example:
+    {
+      "status": "ok"
+    }
