@@ -2,13 +2,13 @@
 
 - [Project Entity](#project-entity)
 	- [**GET** `/projects`](#get-projects)
-	- [**GET** `/project/$id`](#get-project-id)
-	- [**DELETE** `/project/$id`](#delete-project-id)
+	- [**GET** `/project/$id`](#get-projectid)
+	- [**DELETE** `/project/$id`](#delete-projectid)
 	- [**POST** `/project`](#post-project)
 - [Test Case Entity](#test-case-entity)
-	- [**GET** `/project/$id/testcases`](#get-project-id-testcases)
-	- [**GET** `/testcase/$id`](#get-testcase-id)
-	- [**DELETE** `/testcase/$id`](#delete-testcase-id)
+	- [**GET** `/project/$id/testcases`](#get-projectid-testcases)
+	- [**GET** `/testcase/$id`](#get-testcaseid)
+	- [**DELETE** `/testcase/$id`](#delete-testcaseid)
 	- [**POST** `/testcase`](#post-testcase)
 
 
