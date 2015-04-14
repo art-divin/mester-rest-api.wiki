@@ -5,11 +5,15 @@
 	- [**GET** `/project/$id`](#get-projectid)
 	- [**DELETE** `/project/$id`](#delete-projectid)
 	- [**POST** `/project`](#post-project)
-- [Test Case Entity](#test-case-entity)
+- [TestCase Entity](#testcase-entity)
 	- [**GET** `/project/$id/testcases`](#get-projectidtestcases)
 	- [**GET** `/testcase/$id`](#get-testcaseid)
 	- [**DELETE** `/testcase/$id`](#delete-testcaseid)
 	- [**POST** `/testcase`](#post-testcase)
+- [TestStep Entity](#teststep-entity)
+	- [**GET** `/testcase/$id/steps`](#get-testcaseidsteps)
+	- [**POST** `/step`](#post-step)
+	- [**DELETE** `/step/$id`](#delete-stepid)
 
 
 ## Project Entity
@@ -32,7 +36,7 @@ This request responds with a list of all Project instances that are available.
 -
 ### **GET** `/project/$id`
 
-This request responds with a specific project body. Specify ID parameter in order to fetch specific project.
+This request responds with a specific Project body. Specify ID parameter in order to fetch specific Project instance.
 
 #### Response Example:
     {
@@ -46,7 +50,7 @@ This request responds with a specific project body. Specify ID parameter in orde
 -
 ### **DELETE** `/project/$id`
 
-This request deletes specified project. Specify ID parameter in order to delete specific project.
+This request deletes specified Project. Specify ID parameter in order to delete specific Project instance.
 
 #### Response Example:
     {
@@ -80,10 +84,10 @@ This request creates a Project entity and responds with all available Project in
       "status": "ok"
     }
 
-## Test Case Entity
+## TestCase Entity
 ### **GET** `/project/$id/testcases`
 
-This request responds with all available Test Case instances for specified project. Specify ID parameter in order to fetch specific project Test Cases.
+This request responds with all available TestCase instances for specified project. Specify ID parameter in order to fetch specific Project TestCase instances.
 
 #### Response Example:
     {
@@ -110,7 +114,7 @@ This request responds with all available Test Case instances for specified proje
 -
 ### **GET** `/testcase/$id`
 
-This request responds with specific Test Case instance. Specify ID parameter in order to fetch specific Test Case.
+This request responds with specific TestCase instance. Specify ID parameter in order to fetch specific TestCase.
 
 #### Response Example:
     {
@@ -135,7 +139,7 @@ This request responds with specific Test Case instance. Specify ID parameter in 
 -
 ### **DELETE** `/testcase/$id`
 
-This request deletes specified Test Case. Specify ID parameter in order to remove specific Test Case.
+This request deletes specified TestCase. Specify ID parameter in order to remove specific TestCase.
 
 #### Response Example:
     {
@@ -144,7 +148,7 @@ This request deletes specified Test Case. Specify ID parameter in order to remov
 -
 ### **POST** `/testcase`
 
-This request creates a Test Case instance.
+This request creates a TestCase instance.
 
 #### Request Example:
     {
@@ -157,10 +161,10 @@ This request creates a Test Case instance.
       "status": "ok"
     }
 
-## Step Entity
+## TestStep Entity
 ### **GET** `/testcase/$id/steps`
 
-This method returns test steps for specified TestCase entity. Specify ID parameter in order to get specific Test Case' `Step`s.
+This method returns TestStep entities for specified TestCase entity. Specify ID parameter in order to get specific TestCase TestStep instances.
 
 #### Response Example:
     {
@@ -186,7 +190,7 @@ This method returns test steps for specified TestCase entity. Specify ID paramet
 -
 ### **POST** `/step`
 
-This method creates a step as specified in the request payload.
+This method creates a TestStep as specified in the request payload.
 
 #### Request Example:
     {
