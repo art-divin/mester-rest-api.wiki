@@ -198,7 +198,7 @@ This method creates a TestStep as specified in the request payload.
 #### Request Example:
     {
         "number": 3,
-        "testCaseId": 4,
+        "testCaseId": "4",
         "text": "third step"
     }
 
