@@ -16,7 +16,7 @@
 	- [**DELETE** `/step/$id`](#delete-stepid)
 - [CaseTest Entity](#casetest-entity)
 	- [**GET** `/project/$id/tests`](#get-projectidtests)
-	- [**PUT** `/test/$id/start`](#put-testidstart)
+	- [**POST** `/test/$id/submit`](#post-testidsubmit)
 
 
 ## Project Entity
@@ -251,45 +251,101 @@ This method returns all instances of CaseTest that are available. Specify ID par
       ]
     }
 -
-### **PUT** `/test/$id/start`
+### **POST** `/test/$id/submit`
 
-This request marks instance of CaseTest as started. Specify ID parameter in order to update specific CaseTest status.
+This request updates instance of CaseTest. Specify ID parameter in order to update specific CaseTest.
+
+#### Request Example:
+    {
+      "caseTests" : [
+        {
+          "id" : "1",
+          "stepTests" : [
+            {
+              "id" : "1",
+              "status" : "default",
+            },
+            {
+              "id" : "2",
+              "status" : "default",
+            }
+          ]
+        },
+        {
+          "id" : "2",
+          "stepTests" : [
+            {
+              "id" : "3",
+              "status" : "default",
+            },
+            {
+              "id" : "4",
+              "status" : "default",
+            }
+          ]
+        }
+      ]
+    }
 
 #### Response Example:
     {
       "status": "ok",
       "result": {
-        "id": "2",
+        "id": "1",
         "status": "default",
-        "creationDate": "2015-04-07 19:54:55 +0000",
-        "startDate": "2015-04-14 20:50:14 +0000",
+        "creationDate": "2015-04-25 14:01:40 +0200",
+        "startDate": "2015-04-25 14:03:36 +0200",
         "endDate": null,
-        "projectId": "2",
+        "projectId": "1",
         "caseTests": 
         [
           {
-            "id": "3",
+            "id": "1",
             "status": "default",
-            "creationDate": "2015-04-07 19:54:55 +0000",
+            "creationDate": "2015-04-25 14:01:40 +0200",
             "stepTests": 
             [
               {
-                "id": "5",
+                "id": "1",
                 "status": "default",
-                "creationDate": "2015-04-07 19:54:55 +0000",
-                "testStepId": "6",
-                "caseTestId": "3"
+                "creationDate": "2015-04-25 14:01:40 +0200",
+                "testStepId": "3",
+                "caseTestId": "1"
               },
               {
-                "id": "6",
+                "id": "2",
                 "status": "default",
-                "creationDate": "2015-04-07 19:54:55 +0000",
-                "testStepId": "5",
-                "caseTestId": "3"
+                "creationDate": "2015-04-25 14:01:40 +0200",
+                "testStepId": "4",
+                "caseTestId": "1"
               }
             ],
-            "testId": "2",
-            "testCaseId": "3"
+            "testId": "1",
+            "testCaseId": "2"
+          },
+          {
+            "id": "2",
+            "status": "default",
+            "creationDate": "2015-04-25 14:01:40 +0200",
+            "stepTests": 
+            [
+              {
+                "id": "3",
+                "status": "default",
+                "creationDate": "2015-04-25 14:01:40 +0200",
+                "testStepId": "2",
+                "caseTestId": "2"
+              },
+              {
+                "id": "4",
+                "status": "default",
+                "creationDate": "2015-04-25 14:01:40 +0200",
+                "testStepId": "1",
+                "caseTestId": "2"
+              }
+            ],
+            "testId": "1",
+            "testCaseId": "1"
           }
         ]
       }
