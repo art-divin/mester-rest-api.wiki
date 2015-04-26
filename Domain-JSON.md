@@ -17,6 +17,7 @@
 - [CaseTest Entity](#casetest-entity)
 	- [**GET** `/project/$id/tests`](#get-projectidtests)
 	- [**POST** `/test/$id/submit`](#post-testidsubmit)
+	- [**POST** `/project/$id/test`](#post-projectidtest)
 
 
 ## Project Entity
@@ -351,3 +352,54 @@ This request updates instance of CaseTest. Specify ID parameter in order to upda
       }
     }
 -
+### **POST** `/project/$id/test`
+
+This request creates a new instance of CaseTest. Specify ID parameter in order to create CaseTest instance for specific project.
+
+#### Response Example:
+    {
+      "status": "ok",
+      "result": {
+        "id": "13",
+        "status": "default",
+        "creationDate": "2015-04-26 13:59:59 +0000",
+        "startDate": null,
+        "endDate": null,
+        "projectId": "2",
+        "caseTests": 
+        [
+          {
+            "id": "30",
+            "status": "default",
+            "creationDate": "2015-04-26 13:59:59 +0000",
+            "stepTests": null,
+            "testId": "13",
+            "testCaseId": "7"
+          },
+          {
+            "id": "31",
+            "status": "default",
+            "creationDate": "2015-04-26 13:59:59 +0000",
+            "stepTests": null,
+            "testId": "13",
+            "testCaseId": "3"
+          },
+          {
+            "id": "32",
+            "status": "default",
+            "creationDate": "2015-04-26 13:59:59 +0000",
+            "stepTests": null,
+            "testId": "13",
+            "testCaseId": "4"
+          },
+          {
+            "id": "33",
+            "status": "default",
+            "creationDate": "2015-04-26 13:59:59 +0000",
+            "stepTests": null,
+            "testId": "13",
+            "testCaseId": "20"
+          }
+        ]
+      }
+    }
