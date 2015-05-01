@@ -16,7 +16,7 @@
 	- [**DELETE** `/step/$id`](#delete-stepid)
 - [CaseTest Entity](#casetest-entity)
 	- [**GET** `/project/$id/tests`](#get-projectidtests)
-	- [**POST** `/test/$id/submit`](#post-testidsubmit)
+	- [**PUT** `/test/$id/submit`](#post-testidsubmit)
 	- [**POST** `/project/$id/test`](#post-projectidtest)
 
 
@@ -252,7 +252,7 @@ This method returns all instances of CaseTest that are available. Specify ID par
       ]
     }
 -
-### **POST** `/test/$id/submit`
+### **PUT** `/test/$id/submit`
 
 This request updates instance of CaseTest. Specify ID parameter in order to update specific CaseTest.
 
