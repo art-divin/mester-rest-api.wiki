@@ -16,7 +16,7 @@
 	- [**DELETE** `/step/$id`](#delete-stepid)
 - [CaseTest Entity](#casetest-entity)
 	- [**GET** `/project/$id/tests`](#get-projectidtests)
-	- [**PUT** `/test/$id/submit`](#post-testidsubmit)
+	- [**PUT** `/test/$id/submit`](#put-testidsubmit)
 	- [**POST** `/project/$id/test`](#post-projectidtest)
 
 
